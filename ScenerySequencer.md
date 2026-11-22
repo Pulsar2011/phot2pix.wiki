@@ -365,11 +365,4 @@ The sequencer still needs generators that build the flux of each exposure, inste
 - [ ] **Time window of each exposure**, needed by the transient and moving generators: its start time, its duration (from `exposureTime`, or `macc` × `frame_time` for NISP) and the delay before the next exposure. This also replaces the single persistence `dT` by a delay per exposure.
 - [ ] **Windowed exposures in the sequence**, so that a transient or moving object costs in proportion to its area, not the area of the detector. `DetectorSimulator::simulate()` and `SCA::expose()` already have windowed versions (`c0, r0, ncols, nrows`).
 
-Open questions before writing them:
-
-- How is the PSF represented: analytical or numerical, constant or varying over the field?
-- How are positions given: pixel coordinates, or sky coordinates through a WCS?
-- How is a trajectory parameterised: a linear trail or an ephemeris?
-- How is a light curve described: a table or a function?
-
 <!-- This page is generated from wiki/ScenerySequencer.md in the phot2pix repository. Edit it there: changes made in the web interface are overwritten on the next push. -->
